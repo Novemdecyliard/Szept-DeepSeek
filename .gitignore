@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+backend/.env
+storage/avatars/*
+!storage/avatars/.gitkeep
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
